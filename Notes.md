@@ -27,6 +27,10 @@ Skyrim Flora Overhaul.esp
 --
     0x137C8
 
+Brows.esp
+--
+    0xE4DA8
+
 UDRs
 ==
 
