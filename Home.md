@@ -17,3 +17,4 @@ For "Simple" usage instructions, click [here](https://github.com/airbreather/Ste
 ## "Advanced" Topics
 1. [Command-line Arguments](https://github.com/airbreather/StepperUpper/wiki/Command-line-Arguments)
 2. [Exit Codes](https://github.com/airbreather/StepperUpper/wiki/Exit-Codes)
+3. [Pre- & Post-Process Tweaks](https://github.com/airbreather/StepperUpper/wiki/Pre-&-Post-Process-Tweaks)
