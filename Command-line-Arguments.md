@@ -1,6 +1,5 @@
 *Instructions are current as of version 0.9.32.0*
 
-## Command-line Arguments
 StepperUpper supports these arguments:
 
 1. `-h` / `--help`: Display all the command-line arguments and exits.
