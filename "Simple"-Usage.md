@@ -1,5 +1,7 @@
 *Instructions are current as of version 0.9.3.2*
 
+**It is highly recommended**, after this process is completed, to edit the values in the `MEMORY` section of `enblocal.ini` according to what [this page](http://wiki.step-project.com/ENBoost#Configure_enblocal.ini) says.  If you do not do this, then you will probably **not** be getting the most out of your hardware.
+
 1. Extract the release archive somewhere.
 1. Download the pack *.xml file(s) you want to install.
   1. *For a STEP Core 2.2.9.2 installation, this is the STEP Core and the STEP Core (Finalize) files.*
