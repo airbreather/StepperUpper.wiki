@@ -11,7 +11,7 @@ StepperUpper supports these arguments:
   1. This is the folder that contains `steamapps` as a direct subfolder.
   1. This overrides an auto-detected Skyrim install folder.
 1. `-o` / `--outputFolder`: Where to put the modpack files.
-  1. Must be empty, unless...
+  1. Must be empty, unless `-x` / `--scorch` is specified.
 1. `-x` / `--scorch`: A flag that says it's OK to delete files in the output folder before starting.
   1. Danger: **all** files and folders in the output folder will be deleted.
   1. This also might cause StepperUpper to hang indefinitely if it runs into problems deleting files that are already open.
