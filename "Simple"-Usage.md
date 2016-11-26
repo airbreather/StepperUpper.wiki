@@ -1,5 +1,5 @@
 ## "Simple" Usage
-*Instructions are current as of version 0.9.32.0*
+*Instructions are current as of version 0.9.3.2*
 
 1. Extract the release archive somewhere.
 1. Download the pack *.xml file(s) you want to install.
