@@ -6,7 +6,8 @@ StepperUpper is an application that automatically sets up Skyrim modpacks.
   1. If you have Windows 10, you already have this.
   1. Otherwise, get the latest version from: https://www.microsoft.com/en-us/download/details.aspx?id=53344
 1. Skyrim + all DLCs, including High-Resolution Texture Pack
-1. Read/write access to the Skyrim install folder
+1. Read access to pretty much every file in pretty much every relevant folder
+1. Write access to the Skyrim install folder and the download folder
 1. 7-zip, or some other archive manager capable of handling *.7z files
   1. Used to extract the release archive only.  StepperUpper bundles its own version of 7-zip for its own purposes.
 1. For STEP Extended or similar packs, 32-bin Java must be installed.
