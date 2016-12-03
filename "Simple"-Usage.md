@@ -2,7 +2,7 @@
 
 **It is highly recommended**, after this process is completed, to edit the values in the `MEMORY` section of `enblocal.ini` according to what [this page](http://wiki.step-project.com/ENBoost#Configure_enblocal.ini) says.  If you do not do this, then you will probably **not** be getting the most out of your hardware.
 
-There are other things on that page you might want to check as well.
+There are other things on [this wiki page](https://github.com/airbreather/StepperUpper/wiki/Pre-&-Post-Process-Tweaks) you might want to check as well, if you're not strapped for time.
 
 1. Extract the release archive somewhere.
 1. Download the pack *.xml file(s) you want to install.
