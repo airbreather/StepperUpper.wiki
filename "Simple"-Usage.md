@@ -20,6 +20,7 @@
 1. Click OK.
   1. StepperUpper will start verifying files in your download folder and Skyrim Data folder.
   1. If any files fail to verify and cannot be downloaded automatically, a file called `missing.html` will be created in your selected output folder and opened directly showing which files were not found and giving links to download each one.
+  1. If that did happen, you will probably want to delete `missing.html` after downloading, before you try running it again.
 1. After clicking OK and all files are verified, leave your computer alone, except to do whatever you might need to do to prevent your computer from going to sleep, locking itself, or doing something else on your behalf.
   1. You can get away with doing other stuff while **some** of the tasks are running, but as soon as it gets to the "Finalize" steps, you really need to leave it alone while it does its thing.
   1. If something goes wrong during this, you may have to close AutoHotkey by right-clicking the icon in your notification area that looks like a white "H" on a green background and choosing "Exit".
