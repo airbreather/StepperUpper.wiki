@@ -8,7 +8,7 @@ The author recommends putting customizations into separate pack *.xml files that
 
 ## Additional INI Tweaks
 
-StepperUpper's installation of STEP Core uses Bethesda's `Skyrim_default.ini` file as a baseline for `skyrim.ini` and Bethesda's `VeryHigh.ini` file as a baseline for `skyrimprefs.ini`, then tweaks both of them according to the STEP recommendations.  It also sets the MEMORY section in `enblocal.ini` to some "sample" / "safe" values, which for most users will be too "safe".
+StepperUpper's installation of STEP Core uses Bethesda's `Skyrim_default.ini` file as a baseline for `skyrim.ini` and Bethesda's `VeryHigh.ini` file as a baseline for `skyrimprefs.ini`, then tweaks both of them according to the STEP recommendations.  It also sets the `MEMORY` section in `enblocal.ini` to some "sample" / "safe" values, which for most users will be too "safe".
 
 If you have additional tweaks you want to do, the author recommends creating a pack *.xml file modeled off of "[My STEP Core Tweaks](https://github.com/airbreather/StepperUpper/blob/da4eda7c751a6f7680d2cccdb20e911c5285a5d2/ModpackFiles/My_STEP_Core_Tweaks.xml)" and running that immediately after the STEP Core pack file.  It has a section for each of the *.ini files that you may want to customize.
 
