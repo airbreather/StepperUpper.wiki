@@ -2,7 +2,7 @@
 
 There are a few things you can, and really should, customize yourself.  The defaults should be sufficient to get a "working" installation, but beyond the curtain, there's a bit more out there than just straight "plug-and-play".
 
-If you look at the pack *.xml files, it should become apparent that for the most part, there's a **lot** of opportunity to customize the process yourself.  This is going to just be a list of customizations that the author thinks are **particularly** important and worth calling out.
+If you look at the pack *.xml files, it should become apparent that for the most part, there's a __lot__ of opportunity to customize the process yourself.  This is going to just be a list of customizations that the author thinks are __particularly__ important and worth calling out.
 
 The author recommends putting customizations into separate pack *.xml files that you run alongside the originals, rather than editing the originals yourself, wherever possible.  This will let you update the originals by just replacing the files without losing your customizations.
 
