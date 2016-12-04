@@ -42,6 +42,6 @@ If you're so inclined, you could make your own add-on pack *.xml file and run th
 
 If you **really** want an example for how to do this, see the author's personal tweaks that get run after STEP Extended:
 * [My STEP Extended Tweaks](https://github.com/airbreather/StepperUpper/blob/da4eda7c751a6f7680d2cccdb20e911c5285a5d2/ModpackFiles/My_STEP_Extended_Tweaks.xml)
-* [My STEP Extended Tweaks (Finalize)](https://github.com/airbreather/StepperUpper/blob/da4eda7c751a6f7680d2cccdb20e911c5285a5d2/ModpackFiles/My_STEP_Extended_Tweaks_Finalize-2.2.9.2.xml)
+* [My STEP Extended Tweaks (Finalize)](https://github.com/airbreather/StepperUpper/blob/a15eb37cfcdd52e172dba6694f54d39e78f71c08/ModpackFiles/My_STEP_Extended_Tweaks_Finalize.xml)
 
 Probably the most notable thing there is [FISS](http://www.nexusmods.com/skyrim/mods/48265) and its preset for [Timing is Everything](http://www.nexusmods.com/skyrim/mods/38151).  The preset there comes directly from [this page](http://wiki.step-project.com/Project:MCM_Recommendations#tab=Timing_is_Everything) on the STEP wiki: it's just Kryptopyr's preset, changing `DA09MinLevel` back to 12 as a few people recommended on that page.
