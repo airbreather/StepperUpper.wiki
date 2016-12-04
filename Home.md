@@ -10,7 +10,7 @@ StepperUpper is an application that automatically sets up Skyrim modpacks.
 1. Write access to the Skyrim install folder and the download folder
 1. 7-zip, or some other archive manager capable of handling *.7z files
   1. Used to extract the release archive only.  StepperUpper bundles its own version of 7-zip for its own purposes.
-1. For STEP Extended or similar packs, 32-bin Java must be installed.
+1. For STEP Extended or similar packs, 32-bit Java must be installed.
 
 ## "Simple" Usage
 For "Simple" usage instructions, click [here](https://github.com/airbreather/StepperUpper/wiki/%22Simple%22-Usage).
