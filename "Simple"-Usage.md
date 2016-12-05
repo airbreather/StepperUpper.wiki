@@ -1,4 +1,4 @@
-*Instructions are current as of version 0.9.3.2*
+*Instructions are current as of version 0.9.4.0*
 
 **It is highly recommended**, after this process is completed, to edit the values in the `MEMORY` section of `enblocal.ini` according to what [this page](http://wiki.step-project.com/ENBoost#Configure_enblocal.ini) says.  If you do not do this, then you will probably **not** be getting the most out of your hardware.
 
@@ -19,6 +19,7 @@ There are other things [over here](https://github.com/airbreather/StepperUpper/w
     1. It's not nested too deeply in the filesystem.  The author uses "C:\Games\STEPDump".
 1. Leave the last two folders blank.
   1. If you get errors from StepperUpper saying that it can't auto-detect either or both of these, reinstall Skyrim and/or 32-bit Java.
+1. Set your screen resolution and preferred full-screen mode as appropriate.
 1. Click OK.
   1. StepperUpper will start verifying files in your download folder and Skyrim Data folder.
   1. If any files fail to verify and cannot be downloaded automatically, a file called `missing.html` will be created in your selected output folder and opened directly showing which files were not found and giving links to download each one.
