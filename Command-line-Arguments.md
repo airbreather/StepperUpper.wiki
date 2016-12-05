@@ -1,4 +1,4 @@
-*Instructions are current as of version 0.9.3.2*
+*Instructions are current as of version 0.9.4.0*
 
 StepperUpper supports these arguments:
 
@@ -26,3 +26,6 @@ StepperUpper supports these arguments:
   1. It's only useful to turn this on when creating / updating pack *.xml files themselves.
 1. `--noPauseAtEnd`: A flag that says to skip the pause at the end.
   1. Normally, StepperUpper emulates a `pause` normally seen in batch files to keep the window alive after completion so that the user can see what happened.  This is likely undesirable if StepperUpper itself is used in batch files.
+1. `--screenHeight`: Vertical resolution for the game, in pixels (default: primary screen height).
+1. `--screenWidth`: Horizontal resolution for the game, in pixels (default: primary screen width).
+1. `--fullScreenMode`: Full-screen mode (options: windowed, fullScreen, windowedNoBorders, fullScreenNoBorders) (default: fullScreen)
