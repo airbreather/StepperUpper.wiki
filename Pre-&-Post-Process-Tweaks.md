@@ -1,4 +1,4 @@
-*Instructions are current as of version 0.9.3.2*
+*Instructions are current as of version 0.9.4.0*
 
 There are a few things you can, and really should, customize yourself.  The defaults should be sufficient to get a "working" installation, but beyond the curtain, there's a bit more out there than just straight "plug-and-play".
 
