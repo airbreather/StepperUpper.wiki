@@ -1,4 +1,4 @@
-*Instructions are current as of version 0.9.3.2*
+*Instructions are current as of version 0.9.4.0*
 
 StepperUpper will exit with one of these codes:
 
