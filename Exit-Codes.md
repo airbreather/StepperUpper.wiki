@@ -1,4 +1,4 @@
-*Instructions are current as of version 0.9.4.0*
+*Instructions are current as of version 2.0.0.0*
 
 StepperUpper will exit with one of these codes:
 
@@ -15,8 +15,9 @@ StepperUpper will exit with one of these codes:
   * e.g.: `h` / `--help` was specified, `-o` was given without a folder, etc.
 * 9: one or more of `-p`, `-o`, and/or `-d` was missing, and the user did not fix this problem through the UI.
 * 10: some general unexpected error happened (details were written out to STDERR)
-* 11: a pack file requires Steam (not just Skyrim), but a Steam folder was not specified.
+* 11: a pack file requires Steam (not just Skyrim), but a Steam folder was not specified. (1.x and below only)
   * in theory, this should only happen if using particularly old pack files or custom ones.
 * 12: a pack file requires Skyrim, but a Steam folder was not specified and the Skyrim install path could not be auto-detected.
 * 13: a pack file has a `Game` attribute identifying a game that StepperUpper does not recognize (currently only "Skyrim2011")
 * 14: the Java bin folder does not contain a file called `javaw.exe`
+* 15: a pack file requires a tool version lower than 2.x (2.x and above only)
