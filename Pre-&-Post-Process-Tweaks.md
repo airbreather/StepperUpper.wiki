@@ -28,8 +28,8 @@ Special notes about how StepperUpper sets up the tools:
 1. Generally, all of the "first-timer" messages will pop up the first time you load them.
 1. Generally, "absolute" / "full" paths are used in the config files, so do not move your output folder after setting it up.
 1. Mod Organizer is set up with separate profiles for STEP Core and STEP Extended, each of which has its own profile-specific save folder that's separate from anything else you've run before.
-  1. This makes it so you won't accidentally corrupt your vanilla or other pre-existing save files.
-  1. It also means you will delete your save files if you delete your output directory (perhaps to reset your environment from scratch), so be careful to copy these out before resetting.
+    1. This makes it so you won't accidentally corrupt your vanilla or other pre-existing save files.
+    1. It also means you will delete your save files if you delete your output directory (perhaps to reset your environment from scratch), so be careful to copy these out before resetting.
 1. LOOT uses a custom data directory with the STEP-mandated meta rules pre-loaded into it, and **only** those meta rules.  Any other custom user-specific meta rules will intentionally not be used by LOOT unless you specifically change them yourself.
 1. Wrye Bash gets run through a special batch file that copies a special `bash.ini` file from the current Mod Organizer profile's virtual data directory before running Wrye Bash itself, to ensure that all of the bashed patch settings, etc., are isolated to the individual Mod Organizer profile instead of the default machine-wide folder.
 
